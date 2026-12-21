@@ -1,0 +1,29 @@
+# Keil / STM32 build outputs
+**/Objects/
+**/Listings/
+**/*.o
+**/*.d
+**/*.crf
+**/*.dep
+**/*.axf
+**/*.htm
+**/*.iex
+**/*.lnp
+**/*.map
+**/*.scvd
+**/*.lst
+**/*.dbgconf
+**/*.hex
+**/*.bin
+**/*.uvguix.*
+**/*.uvoptx
+**/~$*
+
+# Temporary report workspace and generated office files
+PHC/汇报/
+**/.report-work/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.tmp
